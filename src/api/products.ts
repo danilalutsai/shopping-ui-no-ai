@@ -2,8 +2,7 @@ import type { Product, ProductsResponse } from '@/types/product';
 import { loadData } from './client';
 
 export async function getProduct(id: number): Promise<Product> {
-  const product = await loadData<Product>(`products/${id}`);
-  return product;
+  return loadData<Product>(`products/${id}`);
 }
 
 export async function getProducts(): Promise<ProductsResponse> {

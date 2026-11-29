@@ -26,6 +26,7 @@ API: DummyJSON (dummyjson.com): products, auth (/auth/login, /auth/me).
 10. Polish + deploy
 
 ## Current progress
-- [ ] Milestone 1
+- [X] Milestone 1
+- [ ] Milestone 2
 
 Tick off milestones as you go. That way every new session knows where you are.
