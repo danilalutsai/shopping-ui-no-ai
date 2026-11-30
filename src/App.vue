@@ -1,11 +1,23 @@
 <script setup lang="ts">
-import { getProduct } from './api/products';
-  console.log('A message');
-  getProduct(1).then((x) => console.log(x.title));
+import { RouterLink } from 'vue-router';
+
+const links = [
+  { name: 'Home', to: '/' },
+  { name: 'Shop', to: '/shop' },
+];
 </script>
 
 <template>
-  <h2>Welcome to my online-shop</h2>
+  <nav>
+    <RouterLink class="nav-link" v-for="link in links" :key="link.name" :to="link.to">
+      {{ link.name }}
+    </RouterLink>
+  </nav>
+  <RouterView />
 </template>
 
-<style scoped></style>
+<style scoped>
+.nav-link {
+  margin: 10px;
+}
+</style>
