@@ -14,9 +14,9 @@ onMounted(loadProducts);
   <p v-if="loading">Loading...</p>
   <p v-else-if="error">{{ error }}</p>
 
-  <ul v-else>
-    <ProductCard v-for="product in products" :key="product.id" :product="product" class="my-10" />
-  </ul>
+  <div class="bg-gray-100 md:grid md:grid-cols-3 m-10" v-else>
+    <ProductCard v-for="product in products" :key="product.id" :product="product" class="my-10 bg-white" />
+  </div>
 </template>
 
 <style scoped></style>
