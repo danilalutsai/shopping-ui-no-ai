@@ -27,6 +27,8 @@ API: DummyJSON (dummyjson.com): products, auth (/auth/login, /auth/me).
 
 ## Current progress
 - [X] Milestone 1
-- [ ] Milestone 2
+- [X] Milestone 2
+- [X] Milestone 2
+- [ ] Milestone 3
 
 Tick off milestones as you go. That way every new session knows where you are.
